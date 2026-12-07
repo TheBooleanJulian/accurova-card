@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Accurova Card: A static digital business card / landing page for Accurova" width="100%"></p>
+
 <div align="center">
 
 # accurova-card
@@ -77,15 +79,12 @@ defaults, so `/stats` stays locked until both are set). The Hyperdrive binding a
 - **2026-08-23** — Filled headshot and hero-strip placeholders from accurova.com; added testimonial carousel and confirmed Instagram link
 - **2026-08-17** — Initial release: FastAPI-served digital business card with logo, badges, analytics tracking, and a protected stats page
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
----
-
-<div align="center">
-<sub>Built by <a href="https://github.com/TheBooleanJulian">@TheBooleanJulian</a></sub>
-</div>
