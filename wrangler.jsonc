@@ -15,7 +15,7 @@
   },
   // Cutover, in order: apply the migration + `node scripts/provision.mjs <supabase.env> accurova_card <out dir>` in
   // thebooleanjulian-db (prints the Hyperdrive id), copy the old rows across, then uncomment both blocks and deploy.
-  // "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "<accurova-card-db id from provision.mjs>" }],
-  // "routes": [{ "pattern": "card.accurova.com", "custom_domain": true }],
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "fedb8ef38cb54cf8849ba3ffd5ed5cfb" }],
+  "routes": [{ "pattern": "card.accurova.com", "custom_domain": true }],
   "observability": { "enabled": true }
 }
