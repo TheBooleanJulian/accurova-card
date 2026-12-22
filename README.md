@@ -48,7 +48,9 @@ project (migration in `thebooleanjulian-db`). `app/` is the original FastAPI ver
 
 ## Screenshots
 
-_Screenshots coming soon._ Some imagery on the live card (headshot, hero shots) was pulled from accurova.com's existing site assets and is flagged with `PLACEHOLDER` comments in `public/index.html` pending dedicated photography.
+![Top of the digital name card on a phone: logo, name, role and credential badges](docs/screenshots/card.png)
+
+Some imagery on the live card (headshot, hero shots) was pulled from accurova.com's existing site assets and is flagged with `PLACEHOLDER` comments in `public/index.html` pending dedicated photography.
 
 ## Setup / Quick Start
 
